@@ -62,7 +62,6 @@
       <registerWithProxy>true</registerWithProxy>
     </sipProxies>
     <sipCallFeatures>
-      <cnfJoinEnabled>true</cnfJoinEnabled>
       <callForwardURI>x-cisco-serviceuri-cfwdall</callForwardURI>
       <callPickupURI>x-cisco-serviceuri-pickup</callPickupURI>
       <callPickupListURI>x-cisco-serviceuri-opickup</callPickupListURI>
@@ -71,11 +70,12 @@
       <abbreviatedDialURI>x-cisco-serviceuri-abbrdial</abbreviatedDialURI>
       <rfc2543Hold>false</rfc2543Hold>
       <callHoldRingback>1</callHoldRingback>
-      <localCfwdEnable>true</localCfwdEnable>
       <semiAttendedTransfer>true</semiAttendedTransfer>
       <anonymousCallBlock>0</anonymousCallBlock>
       <callerIdBlocking>0</callerIdBlocking>
+      <localCfwdEnable>true</localCfwdEnable>
       <dndControl>0</dndControl>
+      <cnfJoinEnabled>true</cnfJoinEnabled>
       <remoteCcEnable>true</remoteCcEnable>
       <retainForwardInformation>false</retainForwardInformation>
       <uriDialingDisplayPreference>1</uriDialingDisplayPreference>
@@ -136,7 +136,7 @@
         <sharedLine>false</sharedLine>
         <messageWaitingLampPolicy>3</messageWaitingLampPolicy>
         <messageWaitingAMWI>0</messageWaitingAMWI>
-        <messagesNumber></messagesNumber>
+        <messagesNumber>x-cisco-serviceuri-messages</messagesNumber>
         <ringSettingIdle>4</ringSettingIdle>
         <ringSettingActive>5</ringSettingActive>
         <forwardCallInfoDisplay>
