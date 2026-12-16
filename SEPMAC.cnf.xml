@@ -267,6 +267,7 @@
     <actionButtonServiceDestination></actionButtonServiceDestination>
     <actionButtonServiceName></actionButtonServiceName>
     <serviceTrigger>0</serviceTrigger>
+    <dialOutDelay>0</dialOutDelay>
   </vendorConfig>
   <versionStamp>d902ed5a-c1e5-4233-b1d6-a960d53d1c3a</versionStamp>
   <loadInformation></loadInformation>
