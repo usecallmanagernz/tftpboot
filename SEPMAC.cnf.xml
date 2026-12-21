@@ -236,6 +236,15 @@
     <backlightOnDuration>10:00</backlightOnDuration>
     <backlightIdleTimeout>00:10</backlightIdleTimeout>
     <backlightOnWhenIncomingCall>1</backlightOnWhenIncomingCall>
+    <workDays>2,3,4,5,6</workDays>
+    <workingHoursStart>08:00</workingHoursStart>
+    <workingHoursEnd>18:00</workingHoursEnd>
+    <displayOffLedIndicator>1</displayOffLedIndicator>
+    <deepSleep>0</deepSleep>
+    <enterDeepSleepAfterWorkingHourEnd>0</enterDeepSleepAfterWorkingHourEnd>
+    <wakeupFromDeepSleepBeforeWorkingHourStart>0</wakeupFromDeepSleepBeforeWorkingHourStart>
+    <deepSleepIdleTimeout>0</deepSleepIdleTimeout>
+    <enableDeepSleepAudibleAlert>true</enableDeepSleepAudibleAlert>
     <recordingTone>0</recordingTone>
     <recordingToneLocalVolume>100</recordingToneLocalVolume>
     <recordingToneRemoteVolume>50</recordingToneRemoteVolume>
@@ -268,6 +277,15 @@
     <actionButtonServiceName></actionButtonServiceName>
     <serviceTrigger>0</serviceTrigger>
     <dialOutDelay>0</dialOutDelay>
+    <silentEmergencyCall>0</silentEmergencyCall>
+    <missedcallLedAlert>1</missedcallLedAlert>
+    <helpDeskFunction>0</helpDeskFunction>
+    <customMenuName></customMenuName>
+    <!-- <quickCallName0></quickCallName0>
+    <quickCallNumber0></quickCallNumber0> -->
+    <audioComplianceStandard>0</audioComplianceStandard>
+    <msCalendar>1</msCalendar>
+    <calendarLoginExpiryTimer></calendarLoginExpiryTimer>
   </vendorConfig>
   <versionStamp>d902ed5a-c1e5-4233-b1d6-a960d53d1c3a</versionStamp>
   <loadInformation></loadInformation>
